@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "target-ring",
+  "version": "${version}",
+  "name": "Target Ring",
+  "description": "Світиться кільце зі шлейфом, що ходить по хітбоксу цілі під прицілом.",
+  "authors": ["you"],
+  "environment": "client",
+  "entrypoints": { "client": ["com.example.targetring.TargetRingMod"] },
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
